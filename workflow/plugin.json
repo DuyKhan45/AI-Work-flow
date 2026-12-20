@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "dental-clinic-ba",
+  "displayName": "Dental Clinic BA",
+  "version": "0.1.0",
+  "description": "Business analysis workflow for a private dental clinic: discovery, specification, acceptance criteria, and independent audit."
+}
